@@ -6,15 +6,7 @@ World Roads VR er et bilspill for Meta Quest. Utvikleren tar personvernet ditt p
 
 ## Hva som sendes over internett, og hvorfor
 
-**1. Været (Meteorologisk institutt)**
-
-Med «Ekte vær» henter spillet værvarselet for byen du kjører i fra Meteorologisk institutt (api.met.no).
-
-- Spørringen inneholder bare byens koordinater, aldri hvor du er.
-- Som ved alle forespørsler på nettet ser instituttet IP-adressen til brillene.
-- Instituttets personvernerklæring: https://www.met.no/om-oss/personvern
-
-**2. Flerspiller (Unity Gaming Services)**
+**1. Flerspiller (Unity Gaming Services)**
 
 Når du lager eller blir med i et rom, går forbindelsen gjennom Unitys tjenester (Unity Authentication og Relay).
 
@@ -24,10 +16,11 @@ Når du lager eller blir med i et rom, går forbindelsen gjennom Unitys tjeneste
 - Når spillet starter, henter det også innstillingene for spillet (hvilke deler som er slått på) fra Unity Remote Config med den samme anonyme ID-en.
 - Unitys personvernerklæring: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
-**3. Meta (brukernavnet, resultatlistene og skylagringen)**
+**2. Meta (brukernavnet, resultatlistene og skylagringen)**
 
 - **Brukernavnet:** når du er med i et rom, viser spillet brukernavnet ditt hos Meta over bilen din hos de andre i rommet. Navnet hentes fra Meta og lagres bare på brillene dine.
 - **Resultatlistene:** rundetidene dine sendes til Metas resultatlister for spillet, sammen med brukernavnet ditt, så de kan vises for andre spillere.
+- **Rapportering:** hvis du rapporterer en annen spiller med Rapporter-knappen i Quest-menyen, sendes rapporten gjennom Metas rapporteringstjeneste til utvikleren, og den brukes bare til å behandle rapporten.
 - **Skylagringen:** innstillingene og rekordene kan sikkerhetskopieres i Metas skylagring, hvis den er slått på på brillene dine.
 - Meta Quest-plattformen og Meta-butikken behandler data etter Metas egne vilkår, for eksempel kjøpet og at du eier appen. Metas personvernerklæring: https://www.meta.com/legal/privacy-policy/
 
@@ -60,15 +53,7 @@ World Roads VR is a driving game for Meta Quest. It has no accounts of its own, 
 
 ## What is sent over the internet, and why
 
-**1. Weather (Norwegian Meteorological Institute)**
-
-With "Real weather", the game fetches the forecast for the city you drive in from api.met.no.
-
-- The request contains only the city's coordinates, never your own location.
-- As with any web request, the institute sees the headset's IP address.
-- Their privacy policy: https://www.met.no/en/about-us/privacy
-
-**2. Multiplayer (Unity Gaming Services)**
+**1. Multiplayer (Unity Gaming Services)**
 
 When you create or join a room, the connection goes through Unity's services (Unity Authentication and Relay).
 
@@ -78,10 +63,11 @@ When you create or join a room, the connection goes through Unity's services (Un
 - When the game starts, it also fetches the game's settings (which parts are turned on) from Unity Remote Config with the same anonymous ID.
 - Unity's privacy policy: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
-**3. Meta (user name, leaderboards and cloud backup)**
+**2. Meta (user name, leaderboards and cloud backup)**
 
 - **User name:** when you are in a room, the game shows your Meta user name above your car to the other players in the room. The name is fetched from Meta and stored only on your headset.
 - **Leaderboards:** your lap times are sent to Meta's leaderboards for the game, together with your user name, so they can be shown to other players.
+- **Reporting:** if you report another player with the Report button in the Quest menu, the report is sent through Meta's reporting service to the developer and is used only to handle the report.
 - **Cloud backup:** your settings and records may be backed up in Meta's cloud storage if it is turned on for your headset.
 - The Meta Quest platform and the Meta store process data under Meta's own terms, for example your purchase and that you own the app. Meta's privacy policy: https://www.meta.com/legal/privacy-policy/
 
@@ -102,4 +88,4 @@ The game is not made for children under 13 and does not knowingly collect inform
 
 ## Contact
 
-For privacy questions, write to worldroadsvr@gmail.c
+For privacy questions, write to worldroadsvr@gmail.com.
